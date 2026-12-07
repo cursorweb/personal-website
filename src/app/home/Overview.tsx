@@ -62,7 +62,8 @@ function AboutSection() {
         <SectionCard title="About">
             <p className="my-5 overflow-hidden">
                 <img src="/assets/portrait.jpg" className="float-left mr-5 relative block" width={100} />
-                Hey! My name is Junhao Zhang, but you can call me Jerry. I'm a freshman studying Math and Computer Science at the University of Illinois, Urbana-Champaign.
+                Hey! My name is Junhao Zhang, but you can call me Jerry. I am studying Math and Computer Science at the University of Illinois, Urbana-Champaign.
+                I also have a second major in Spanish, and I plan to study abroad.
                 My interests include game development, web development, AI, and programming language design.
                 Feel free to reach out! <Link href="/contact" className="link">Contact me</Link>.
             </p>
